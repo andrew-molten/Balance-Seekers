@@ -17,7 +17,12 @@
   },
   "homepage": "https://github.com/andrewmolten/Balance-Seekers#readme",
   "dependencies": {
-    "@parcel/transformer-sass": "^2.7.0",
-    "parcel": "^2.7.0"
+    "@parcel/transformer-sass": "2.16.4",
+    "parcel": "2.16.4"
+  },
+  "overrides": {
+    "@mischnic/json-sourcemap": {
+      "@lezer/lr": "1.4.13"
+    }
   }
 }
